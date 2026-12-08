@@ -1,0 +1,92 @@
+{
+  "categories": [
+    { "id": "cuci-lipat", "name": "Cuci & Lipat", "icon": "Shirt" },
+    { "id": "cuci-setrika", "name": "Cuci & Setrika", "icon": "Sparkles" },
+    { "id": "setrika", "name": "Setrika Saja", "icon": "Zap" },
+    { "id": "express", "name": "Express", "icon": "Timer" },
+    { "id": "khusus", "name": "Item Khusus", "icon": "Package" }
+  ],
+  "services": [
+    {
+      "id": "svc-001",
+      "categoryId": "cuci-lipat",
+      "name": "Cuci Lipat Reguler",
+      "unit": "kg",
+      "price": 7000,
+      "etaHours": 48,
+      "description": "Cuci + lipat, tanpa setrika"
+    },
+    {
+      "id": "svc-002",
+      "categoryId": "cuci-setrika",
+      "name": "Cuci Setrika Reguler",
+      "unit": "kg",
+      "price": 10000,
+      "etaHours": 48
+    },
+    {
+      "id": "svc-003",
+      "categoryId": "setrika",
+      "name": "Setrika Saja",
+      "unit": "kg",
+      "price": 6000,
+      "etaHours": 24
+    },
+    {
+      "id": "svc-004",
+      "categoryId": "express",
+      "name": "Cuci Setrika Express 6 Jam",
+      "unit": "kg",
+      "price": 18000,
+      "etaHours": 6
+    },
+    {
+      "id": "svc-005",
+      "categoryId": "express",
+      "name": "Cuci Setrika Express 12 Jam",
+      "unit": "kg",
+      "price": 14000,
+      "etaHours": 12
+    },
+    {
+      "id": "svc-006",
+      "categoryId": "khusus",
+      "name": "Selimut / Bed Cover",
+      "unit": "pcs",
+      "price": 25000,
+      "etaHours": 72
+    },
+    {
+      "id": "svc-007",
+      "categoryId": "khusus",
+      "name": "Boneka Besar",
+      "unit": "pcs",
+      "price": 20000,
+      "etaHours": 72
+    },
+    {
+      "id": "svc-008",
+      "categoryId": "khusus",
+      "name": "Jas / Setelan Formal",
+      "unit": "set",
+      "price": 35000,
+      "etaHours": 48
+    },
+    {
+      "id": "svc-009",
+      "categoryId": "khusus",
+      "name": "Sepatu",
+      "unit": "pcs",
+      "price": 30000,
+      "etaHours": 48
+    },
+    {
+      "id": "svc-010",
+      "categoryId": "cuci-lipat",
+      "name": "Cuci Lipat Express 12 Jam",
+      "unit": "kg",
+      "price": 12000,
+      "etaHours": 12
+    }
+  ]
+}
